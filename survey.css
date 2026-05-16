@@ -1,0 +1,112 @@
+body {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fdc57b
+}
+main {
+    background-color: #394a51;
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px white;
+}
+#title {
+    text-align: center;
+}
+#description {
+    text-align: center;
+    font-size: 1.2em;
+}
+hr {
+    margin: 20px 0;
+    border-color: black;
+}
+#survey-form {
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+}
+.personal-info {
+    margin-top: 10px;
+    gap: 10px;
+    font-size: 1.1rem;
+}
+fieldset {
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 20px 0;
+    padding: 10px;
+}
+fieldset legend {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+.gen label {
+    display: inline-block;
+}
+
+textarea {
+    width: 97%;
+    margin: 0 auto;
+}
+input {
+    color: white;
+}
+input:not([type="radio"]):not([type="checkbox"]), textarea{
+    width: 95%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: transparent;
+}
+.risk-assessment label, .symptoms label, .medical-history label {
+    font-size: 1.1rem;
+    display: inline-block;
+}
+input:is([type="radio"], [type="checkbox"]) {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;   
+    vertical-align: middle;
+}
+input:is([type="radio"], [type="checkbox"]):checked::before {
+    transform: translate(3px, 3px) scale(1.5);
+    background-color: #fdc57b;
+}
+
+input:is([type="radio"], [type="checkbox"])::before {
+    content: " ";
+    display: block;
+    width: 10px;
+    height: 10px;
+    border: 2px solid white;
+    border-radius: 50%;
+    transform: translate(3px, 3px) scale(1);
+    transition: all 0.3s ease-in;
+}
+button {
+    background-color: #fdc57b;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input::placeholder, textarea::placeholder {
+    color: whitesmoke;
+}
+button:hover {
+    background-color: transparent;
+    color: #fdc57b;
+    border: 1px solid #fdc57b;
+    transform: translate(3px, 3px);
+    transition: all 0.3s ease-in;
+}
